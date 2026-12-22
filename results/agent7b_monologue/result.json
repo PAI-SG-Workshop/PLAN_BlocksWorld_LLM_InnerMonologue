@@ -1,0 +1,82 @@
+{
+  "model": "agent7b_monologue",
+  "group": "AGENT",
+  "stage": "S-run",
+  "metric": "task_success",
+  "value": 0.075,
+  "baseline": null,
+  "criteria": {
+    "metric_min": 0.135
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-18 12:54:51",
+  "extra": {
+    "item": "InnerMonologue",
+    "llm": "Qwen/Qwen2.5-7B-Instruct",
+    "tasks": 40,
+    "random_success": 0.085,
+    "parse_rate": 1.0,
+    "mean_optimal_len": 3.65,
+    "min_per_task": 0.048,
+    "four_bit": true,
+    "transcripts": [
+      {
+        "prompt_tail": "m: X is on Y, Y is on the table.)\n\nNow. Current scene: B on D on E on C on A on table.\nGoal scene: A on D on B on table; E on C on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nFeedback from the last step: Start.\nGive only the next step as: move X Y",
+        "answer": "move E C"
+      },
+      {
+        "prompt_tail": "on the table.)\n\nNow. Current scene: B on D on E on C on A on table.\nGoal scene: A on D on B on table; E on C on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nFeedback from the last step: move E C is not possible.\nGive only the next step as: move X Y",
+        "answer": "move E C"
+      },
+      {
+        "prompt_tail": "on the table.)\n\nNow. Current scene: B on D on E on C on A on table.\nGoal scene: A on D on B on table; E on C on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nFeedback from the last step: move E C is not possible.\nGive only the next step as: move X Y",
+        "answer": "move E C"
+      },
+      {
+        "prompt_tail": "on the table.)\n\nNow. Current scene: B on D on E on C on A on table.\nGoal scene: A on D on B on table; E on C on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nFeedback from the last step: move E C is not possible.\nGive only the next step as: move X Y",
+        "answer": "move E C"
+      },
+      {
+        "prompt_tail": "on the table.)\n\nNow. Current scene: B on D on E on C on A on table.\nGoal scene: A on D on B on table; E on C on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nFeedback from the last step: move E C is not possible.\nGive only the next step as: move X Y",
+        "answer": "move E C"
+      },
+      {
+        "prompt_tail": "on the table.)\n\nNow. Current scene: B on D on E on C on A on table.\nGoal scene: A on D on B on table; E on C on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nFeedback from the last step: move E C is not possible.\nGive only the next step as: move X Y",
+        "answer": "move E C"
+      },
+      {
+        "prompt_tail": "on the table.)\n\nNow. Current scene: B on D on E on C on A on table.\nGoal scene: A on D on B on table; E on C on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nFeedback from the last step: move E C is not possible.\nGive only the next step as: move X Y",
+        "answer": "move E C"
+      },
+      {
+        "prompt_tail": "on the table.)\n\nNow. Current scene: B on D on E on C on A on table.\nGoal scene: A on D on B on table; E on C on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nFeedback from the last step: move E C is not possible.\nGive only the next step as: move X Y",
+        "answer": "move E C"
+      },
+      {
+        "prompt_tail": "on the table.)\n\nNow. Current scene: B on D on E on C on A on table.\nGoal scene: A on D on B on table; E on C on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nFeedback from the last step: move E C is not possible.\nGive only the next step as: move X Y",
+        "answer": "move E C"
+      },
+      {
+        "prompt_tail": "on the table.)\n\nNow. Current scene: B on D on E on C on A on table.\nGoal scene: A on D on B on table; E on C on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nFeedback from the last step: move E C is not possible.\nGive only the next step as: move X Y",
+        "answer": "move E C"
+      },
+      {
+        "prompt_tail": "on the table.)\n\nNow. Current scene: B on D on E on C on A on table.\nGoal scene: A on D on B on table; E on C on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nFeedback from the last step: move E C is not possible.\nGive only the next step as: move X Y",
+        "answer": "move E C"
+      },
+      {
+        "prompt_tail": "on the table.)\n\nNow. Current scene: B on D on E on C on A on table.\nGoal scene: A on D on B on table; E on C on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nFeedback from the last step: move E C is not possible.\nGive only the next step as: move X Y",
+        "answer": "move E C"
+      }
+    ],
+    "prompt": "v2: one worked example + scene notation note",
+    "peak_vram_gb": 5.82,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.036,
+  "end": "2026-12-18 12:56:59"
+}
